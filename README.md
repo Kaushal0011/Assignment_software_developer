@@ -1,6 +1,6 @@
 # NSE Market Data Feed Handler
 
-**Low-Latency Multi-Asset Market Data Processor for NSE Co-location **
+**Low-Latency Multi-Asset Market Data Processor for NSE Co-location***
 
 A high-performance C++ implementation of a market data feed handler with sub-microsecond latency, featuring:
 - Geometric Brownian Motion tick generation
